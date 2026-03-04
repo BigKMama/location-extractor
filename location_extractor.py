@@ -93,7 +93,7 @@ def location_is_missing(location: Optional[str]) -> bool:
     return location.strip().lower() in _MISSING_LOCATION_MARKERS
 
 
-def _clean_candidate(raw: str) -> Optional[str]:
+def _clean_candidate(raw: Optional[str]) -> Optional[str]:
     text = re.sub(r"\s+", " ", (raw or "")).strip().strip(".,;:-")
     if not text:
         return None

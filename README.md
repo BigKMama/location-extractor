@@ -39,9 +39,13 @@ The extractor uses a 4-level priority system:
 
 ## Installation
 
+Copy `location_extractor.py` into your project — it has zero dependencies (pure stdlib).
+
+To run the tests:
+
 ```bash
-pip install location-extractor
-# or just copy location_extractor.py into your project
+pip install pytest
+pytest tests/
 ```
 
 ## License
